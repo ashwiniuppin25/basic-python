@@ -1,0 +1,5 @@
+# No external packages are required for this project.
+# All notebooks use only the Python standard library
+# (built-in functions like input() and print()).
+#
+# Recommended: Anaconda distribution with Python 3.8 or higher
